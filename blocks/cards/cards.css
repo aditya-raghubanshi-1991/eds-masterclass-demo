@@ -27,7 +27,7 @@
 
 /* Card image */
 .cards .cards-card-image {
-  width: 100%;
+  width: 50%;
   height: 200px;
   overflow: hidden;
   background: linear-gradient(135deg, var(--brand-3) 0%, var(--brand-1) 100%);
